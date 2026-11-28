@@ -91,7 +91,7 @@ hardware o impresora detrás. Si algún día conecto un dongle, deja de interven
 ## Instalación
 
 ```bash
-git clone https://github.com/JeanpiDev/dotfiles.git ~/dotfiles
+git clone https://github.com/Jxanpi/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./install.sh --dry-run   # ver qué haría, sin tocar nada
 ./install.sh             # aplicar
